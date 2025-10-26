@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>css-var-resolver demo</title>
+    <style>
+      :root {
+        --primary-color: #ff5722;
+        --spacing-unit: 12px;
+      }
+      .box {
+        background: var(--primary-color);
+        color: #fff;
+        padding: var(--spacing-unit);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">Box colored by CSS var</div>
+    <pre id="out"></pre>
+
+    <script type="module">
+      import { cssVar } from '../dist/index.js';
+
+      const out = document.getElementById('out');
+      const primary = cssVar('--primary-color', '#000');
+      const spacing = cssVar('spacing-unit', '8px');
+      const missing = cssVar('--does-not-exist', 'fallback');
+      out.textContent = JSON.stringify({ primary, spacing, missing }, null, 2);
+      console.log({ primary, spacing, missing });
+    </script>
+  </body>
+</html>
