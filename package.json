@@ -1,6 +1,6 @@
 {
   "name": "css-var-resolver",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Read CSS custom properties (variables) from JavaScript with optional fallback values.",
   "keywords": [
     "css",
@@ -16,12 +16,11 @@
   "author": "venisha-kalola",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/venisha-kalola/AnimateItNow.git",
-    "directory": "Package/css-var-resolver"
+    "url": "git+https://github.com/venisha-kalola/css-var-resolver.git"
   },
-  "homepage": "https://github.com/venisha-kalola/AnimateItNow/tree/main/Package/css-var-resolver",
+  "homepage": "https://github.com/venisha-kalola/css-var-resolver#readme",
   "bugs": {
-    "url": "https://github.com/venisha-kalola/AnimateItNow/issues"
+    "url": "https://github.com/venisha-kalola/css-var-resolver/issues"
   },
   "type": "module",
   "sideEffects": false,
@@ -40,5 +39,8 @@
   ],
   "engines": {
     "node": ">=14"
+  },
+  "dependencies": {
+    "css-var-resolver": "^0.1.0"
   }
 }
